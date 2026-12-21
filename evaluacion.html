@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluación | Grupo 9</title>
+  <link rel="stylesheet" href="evaluacion.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script defer src="evaluacion.js"></script>
+</head>
+<body>
+  <header class="top"><a href="index.html">← Volver a la página principal</a><span>GRUPO 9</span></header>
+  <main class="wrap">
+    <section class="hero">
+      <span class="tag">EVALUACIÓN ACADÉMICA</span>
+      <h1>Capacitor e Ionic</h1>
+      <p>Acceso a la cámara y recursos nativos con Capacitor</p>
+      <div class="points">5 preguntas · 2 puntos cada una · Total: 10 puntos</div>
+    </section>
+
+    <form id="evaluation-form" class="panel">
+      <h2>Registro del estudiante</h2>
+      <p class="hint">Escribe tus datos antes de comenzar.</p>
+      <div class="fields">
+        <label>Nombre
+          <input id="first-name" type="text" maxlength="60" autocomplete="given-name" required>
+        </label>
+        <label>Apellido
+          <input id="last-name" type="text" maxlength="60" autocomplete="family-name" required>
+        </label>
+      </div>
+
+      <div class="rule"></div>
+      <h2>Preguntas</h2>
+      <p class="hint">Selecciona una sola respuesta por pregunta. Cada respuesta correcta vale 2 puntos.</p>
+
+      <fieldset class="question">
+        <legend>1. ¿Cuál es la función principal de Capacitor?</legend>
+        <label><input type="radio" name="q1" value="a" required> Diseñar imágenes para una página web.</label>
+        <label><input type="radio" name="q1" value="b"> Conectar una aplicación web con funciones del dispositivo.</label>
+        <label><input type="radio" name="q1" value="c"> Reemplazar HTML y CSS.</label>
+      </fieldset>
+
+      <fieldset class="question">
+        <legend>2. ¿Qué permite hacer el plugin Camera?</legend>
+        <label><input type="radio" name="q2" value="a" required> Tomar fotografías o seleccionar imágenes.</label>
+        <label><input type="radio" name="q2" value="b"> Crear cuentas de correo.</label>
+        <label><input type="radio" name="q2" value="c"> Cambiar el sistema operativo.</label>
+      </fieldset>
+
+      <fieldset class="question">
+        <legend>3. ¿Para qué sirven los permisos del dispositivo?</legend>
+        <label><input type="radio" name="q3" value="a" required> Para decorar la aplicación.</label>
+        <label><input type="radio" name="q3" value="b"> Para aumentar el tamaño de la pantalla.</label>
+        <label><input type="radio" name="q3" value="c"> Para autorizar el acceso a recursos como la cámara.</label>
+      </fieldset>
+
+      <fieldset class="question">
+        <legend>4. ¿Qué comando se utiliza para instalar el plugin Camera?</legend>
+        <label><input type="radio" name="q4" value="a" required> npm install @capacitor/camera</label>
+        <label><input type="radio" name="q4" value="b"> npm start camera</label>
+        <label><input type="radio" name="q4" value="c"> ionic create camera-plugin</label>
+      </fieldset>
+
+      <fieldset class="question">
+        <legend>5. ¿Cómo se puede mostrar una fotografía en una página Ionic?</legend>
+        <label><input type="radio" name="q5" value="a" required> Utilizando solamente un párrafo.</label>
+        <label><input type="radio" name="q5" value="b"> Utilizando un elemento de imagen con la dirección de la fotografía.</label>
+        <label><input type="radio" name="q5" value="c"> Eliminando los permisos de la aplicación.</label>
+      </fieldset>
+
+      <button id="submit-button" class="button" type="submit">Enviar evaluación</button>
+      <p id="message" class="message" role="status"></p>
+    </form>
+    <footer>Grupo 9 · Acceso a la cámara y recursos nativos con Capacitor</footer>
+  </main>
+</body>
+</html>
